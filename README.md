@@ -6,7 +6,7 @@
 <h3 align="center">AI Engineer & Data Science student from Algeria · Full-stack developer · Quantum ML</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=amiramii&style=flat-square&color=blueviolet" alt="profile views" />
+  <img src="https://count.getloli.com/get/@amiramii?theme=rule34" alt="counter" />
 </p>
 
 ---
